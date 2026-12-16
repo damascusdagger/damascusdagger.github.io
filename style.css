@@ -34,6 +34,18 @@ a:hover{color:#7d551d}
 .hero h1{color:#fbf3e2;max-width:780px}
 .hero p{color:#e4d5b8;font-size:19px;max-width:760px}
 .hero img{width:100%;height:clamp(240px,42vw,430px);object-fit:cover;border-radius:16px;border:1px solid rgba(227,197,143,.45);display:block;margin-bottom:30px}
+
+/* SEO content: FAQ, breadcrumbs, brand logo */
+.brand{display:flex;align-items:center;gap:12px}
+.brand::after{display:none}
+.brand-logo{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--brass);flex:0 0 auto;background:#fff}
+.breadcrumb{font-size:13.5px;color:var(--muted);margin:0 0 18px}
+.breadcrumb a{color:var(--muted)}
+.faq{margin:28px 0}
+.faq details{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--brass);border-radius:12px;padding:18px 22px;margin:12px 0}
+.faq summary{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:700;color:#211912;cursor:pointer}
+.faq details p{margin:12px 0 4px;color:#453a2e}
+.toc{background:#f1e6d2;border-radius:14px;padding:20px 26px;margin:26px 0}
 .btn{display:inline-block;background:linear-gradient(180deg,#d3ab68,#b98c48);color:#1d150c !important;font-weight:700;letter-spacing:.4px;padding:13px 24px;border-radius:999px;text-decoration:none;margin:8px 12px 4px 0;box-shadow:0 10px 24px rgba(140,100,40,.35);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(140,100,40,.42)}
 .btn.ghost{background:transparent;color:var(--brass-light) !important;border:1px solid var(--brass);box-shadow:none}
