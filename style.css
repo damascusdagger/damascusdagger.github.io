@@ -77,3 +77,6 @@ footer a{color:var(--brass-light)}
   main{padding:34px 17px 56px} body{font-size:16px}
   .hero{border-radius:16px} .btn{display:block;text-align:center;margin-right:0}
 }
+
+.guide-hero{object-fit:contain;background:#fff;height:clamp(240px,42vw,420px)}
+
